@@ -18,4 +18,4 @@ I am a results-driven Data Analyst with a background in Telecom Engineering. I s
 - **Business Impact:** Insights that identify revenue growth and reduce operational waste.
 
 ###  Connect with me
-[LinkedIn]((https://www.linkedin.com/in/redamichael-jemberu-8b377a138/)) | [Upwork Profile]((https://www.upwork.com/freelancers/~0174aa1f69dba39eee))
+[LinkedIn](https://www.linkedin.com/in/redamichael-jemberu-8b377a138/) | [Upwork Profile](https://www.upwork.com/freelancers/~0174aa1f69dba39eee)
